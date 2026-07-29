@@ -6,7 +6,7 @@ A local, offline desktop app for encrypting and decrypting seed phrases (12 or 2
 
 To Provide Full Offline Decryption and Encryption of Seed Phrases for Enhanced Security
 
-![Alt Text](https://ibb.co/3mpXnkqS)
+![Alt Text](https://i.ibb.co/pjfDSn84/Screenshot-from-2026-07-29-23-45-10.png)
 
 ## Security Design
 
