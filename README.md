@@ -6,6 +6,8 @@ A local, offline desktop app for encrypting and decrypting seed phrases (12 or 2
 
 To Provide Full Offline Decryption and Encryption of Seed Phrases for Enhanced Security
 
+![Alt Text](https://ibb.co/3mpXnkqS)
+
 ## Security Design
 
 - **Key derivation:** Argon2id (time_cost=4, memory_cost=128MB, parallelism=2) over `password + magic_number + random salt`
