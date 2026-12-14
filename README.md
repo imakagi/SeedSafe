@@ -1,4 +1,4 @@
-# SeedVault
+# SeedSafe
 
 A local, offline desktop app for encrypting and decrypting seed phrases (12 or 24 words) into a custom `.xxxx` file format. No network calls, no telemetry — everything happens on-disk.
 
@@ -21,7 +21,7 @@ To Provide Full Offline Decryption and Encryption of Seed Phrases for Enhanced S
 pip install -r requirements.txt
 ```
 
-## Build Commmand
+## Build Command
 
 Require PyInstaller
 ```bash
@@ -29,7 +29,7 @@ pip install pyinstaller
 ```
 
 ```bash
-pyinstaller --noconfirm --onefile --windowed   --name SeedVault   --collect-all customtkinter   --collect-all darkdetect   --collect-all argon2   main.py
+pyinstaller --noconfirm --onefile --windowed   --name SeedSafe   --collect-all customtkinter   --collect-all darkdetect   --collect-all argon2   main.py
 ```
 
 Requires Python 3.9+. On Linux you may also need the system `python3-tk` package (Tkinter is bundled on Windows/macOS Python installs).
